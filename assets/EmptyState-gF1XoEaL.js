@@ -1,0 +1,1 @@
+import{C as e,E as t,m as n,y as r}from"./index-J2-yQjSS.js";var i=r({__name:`EmptyState`,props:{description:{default:`暂无数据`}},setup(r){return(i,a)=>{let o=t(`el-empty`);return e(),n(o,{description:r.description,"image-size":90},null,8,[`description`])}}});export{i as t};

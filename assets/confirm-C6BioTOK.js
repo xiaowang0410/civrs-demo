@@ -1,0 +1,1 @@
+import{c as e}from"./index-J2-yQjSS.js";async function t(t){try{return await e.confirm(t.message,t.title,{confirmButtonText:t.confirmText||`确定`,cancelButtonText:`取消`,type:`warning`}),!0}catch{return!1}}export{t};
